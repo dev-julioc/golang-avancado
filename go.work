@@ -4,4 +4,5 @@ use (
 	"./1 - Hello World"
 	"./2 - Slices, Arrays e Ponteiros/2.1 - Introducao"
 	"./2 - Slices, Arrays e Ponteiros/2.2 - Copia simples"
+	"./2 - Slices, Arrays e Ponteiros/2.3 - Deep Copy"
 )
