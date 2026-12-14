@@ -3,4 +3,5 @@ go 1.27.4
 use (
 	"./1 - Hello World"
 	"./2 - Slices, Arrays e Ponteiros/2.1 - Introducao"
+	"./2 - Slices, Arrays e Ponteiros/2.2 - Copia simples"
 )
