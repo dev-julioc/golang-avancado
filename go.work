@@ -17,4 +17,5 @@ use (
 	"./4 - Channels - Padroes - Concorrencia/4.1 - Introducao"
 	"./4 - Channels - Padroes - Concorrencia/4.2 - Channel com buffer"
 	"./4 - Channels - Padroes - Concorrencia/4.3 - Direcoes"
+	"./4 - Channels - Padroes - Concorrencia/4.4 - ErroGroup"
 )
