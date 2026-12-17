@@ -19,4 +19,5 @@ use (
 	"./4 - Channels - Padroes - Concorrencia/4.3 - Direcoes"
 	"./4 - Channels - Padroes - Concorrencia/4.4 - ErroGroup"
 	"./4 - Channels - Padroes - Concorrencia/4.5 - Fan out fan in"
+	"./4 - Channels - Padroes - Concorrencia/4.6 - Pipeline"
 )
