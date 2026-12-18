@@ -26,4 +26,5 @@ use (
 	"./5 - Sincronizacao Avancada/5.1 - RWMutex"
 	"./5 - Sincronizacao Avancada/5.2 - Once"
 	"./5 - Sincronizacao Avancada/5.3 - Cond"
+	"./5 - Sincronizacao Avancada/5.4 - Gerenciando conexao cond"
 )
