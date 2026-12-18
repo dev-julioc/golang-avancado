@@ -23,4 +23,6 @@ use (
 	"./4 - Channels - Padroes - Concorrencia/4.7 - Select"
 	"./4 - Channels - Padroes - Concorrencia/4.8 - Agendamento"
 	"./4 - Channels - Padroes - Concorrencia/4.9 - Broadcast"
+	"./5 - Sincronizacao Avancada/5.1 - RWMutex"
+	"./5 - Sincronizacao Avancada/5.2 - Once"
 )
