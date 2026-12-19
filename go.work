@@ -31,4 +31,5 @@ use (
 	"./5 - Sincronizacao Avancada/5.6 - Pool"
 	"./5 - Sincronizacao Avancada/5.7 - Atomic"
 	"./6 - Interfaces e Tipos Dinamicos/6.1 - Introducao"
+	"./6 - Interfaces e Tipos Dinamicos/6.2 - Interfaces vazias"
 )
