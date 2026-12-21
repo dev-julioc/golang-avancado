@@ -37,4 +37,5 @@ use (
 	"./6 - Interfaces e Tipos Dinamicos/6.6 - Constraints Numéricos"
 	"./6 - Interfaces e Tipos Dinamicos/6.7 - Constraints pré-definadas"
 	"./6 - Interfaces e Tipos Dinamicos/6.8 - Exercicio 1"
+	"./6 - Interfaces e Tipos Dinamicos/6.9 - Cache com Generics"
 )
