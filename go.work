@@ -34,4 +34,5 @@ use (
 	"./6 - Interfaces e Tipos Dinamicos/6.2 - Interfaces vazias"
 	"./6 - Interfaces e Tipos Dinamicos/6.3 - Reflect"
 	"./6 - Interfaces e Tipos Dinamicos/6.5 - Generics"
+	"./6 - Interfaces e Tipos Dinamicos/6.6 - Constraints Numéricos"
 )
