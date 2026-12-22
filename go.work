@@ -42,4 +42,5 @@ use (
 	"./7 - Context/7.2 - Cancelamento"
 	"./7 - Context/7.3 - Timeout e Deadline"
 	"./7 - Context/7.4 - Request Http"
+	"./7 - Context/7.5 - Graceful Shutdown"
 )
