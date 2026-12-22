@@ -40,4 +40,5 @@ use (
 	"./6 - Interfaces e Tipos Dinamicos/6.9 - Cache com Generics"
 	"./7 - Context/7.1 - Introducao"
 	"./7 - Context/7.2 - Cancelamento"
+	"./7 - Context/7.3 - Timeout e Deadline"
 )
