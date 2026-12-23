@@ -47,4 +47,5 @@ use (
 	"./7 - Context/7.7 - Contexto Customizado"
 	"./8 - Profiling/8.1 - CPU"
 	"./8 - Profiling/8.2 - Heap"
+	"./8 - Profiling/8.3 - Allocs"
 )
