@@ -45,4 +45,5 @@ use (
 	"./7 - Context/7.5 - Graceful Shutdown"
 	"./7 - Context/7.6 - Encadeamento"
 	"./7 - Context/7.7 - Contexto Customizado"
+	"./8 - Profiling/8.1 - CPU"
 )
