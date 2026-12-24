@@ -1,0 +1,3 @@
+module github.com/dev-julioc/golang-avancado-ia/profiling/mutex
+
+go 1.27.4
