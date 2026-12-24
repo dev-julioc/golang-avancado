@@ -49,4 +49,5 @@ use (
 	"./8 - Profiling/8.2 - Heap"
 	"./8 - Profiling/8.3 - Allocs"
 	"./8 - Profiling/8.4 - Goroutines"
+	"./8 - Profiling/8.5 - Threads"
 )
