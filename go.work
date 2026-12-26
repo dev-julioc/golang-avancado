@@ -60,4 +60,5 @@ use (
 	"./9 - Testes Automatizados/9.3 - Mocks"
 	"./9 - Testes Automatizados/9.4 - Contextos"
 	"./9 - Testes Automatizados/9.5 - Fuzz e Quick"
+	"./9 - Testes Automatizados/9.6 - Benchmarking"
 )
