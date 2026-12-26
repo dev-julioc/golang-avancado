@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"testing"
 
-	"github.com/dev-julioc/golang-avancado-ia/teste-automatizado/mocks/repository/mocks"
+	"github.com/dev-julioc/golang-avancado/teste-automatizado/mocks/repository/mocks"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 )

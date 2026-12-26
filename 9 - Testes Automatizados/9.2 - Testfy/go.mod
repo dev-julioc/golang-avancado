@@ -1,4 +1,4 @@
-module github.com/dev-julioc/golang-avancado-ia/teste-automatizado/testfy
+module github.com/dev-julioc/golang-avancado/teste-automatizado/testfy
 
 go 1.27.4
 

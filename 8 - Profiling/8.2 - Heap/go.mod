@@ -1,3 +1,3 @@
-module github.com/dev-julioc/golang-avancado-ia/profiling/heap
+module github.com/dev-julioc/golang-avancado/profiling/heap
 
 go 1.27.4

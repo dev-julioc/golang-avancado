@@ -1,4 +1,4 @@
-module github.com/dev-julioc/golang-avancado-ia/teste-automatizado/mocks
+module github.com/dev-julioc/golang-avancado/teste-automatizado/mocks
 
 require github.com/stretchr/testify v1.10.0
 

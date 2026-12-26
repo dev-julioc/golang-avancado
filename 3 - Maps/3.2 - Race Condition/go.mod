@@ -1,3 +1,3 @@
-module github.com/dev-julioc/golang-avancado-ia/maps/race-condition
+module github.com/dev-julioc/golang-avancado/maps/race-condition
 
 go 1.27.4

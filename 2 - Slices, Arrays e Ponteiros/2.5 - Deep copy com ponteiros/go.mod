@@ -1,3 +1,3 @@
-module github.com/dev-julioc/golang-avancado-ia/slices-arrays-ponteiros/deep-copy-ponteiros
+module github.com/dev-julioc/golang-avancado/slices-arrays-ponteiros/deep-copy-ponteiros
 
 go 1.27.4

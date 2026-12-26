@@ -1,4 +1,4 @@
-module github.com/dev-julioc/golang-avancado-ia/interfaces-tipos-dinamicos/exercicio-1
+module github.com/dev-julioc/golang-avancado/interfaces-tipos-dinamicos/exercicio-1
 
 go 1.27.4
 

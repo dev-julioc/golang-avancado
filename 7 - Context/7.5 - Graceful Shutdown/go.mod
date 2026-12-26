@@ -1,4 +1,4 @@
-module github.com/dev-julioc/golang-avancado-ia/context/graceful-shutdown
+module github.com/dev-julioc/golang-avancado/context/graceful-shutdown
 
 go 1.27.4
 

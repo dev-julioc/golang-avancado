@@ -5,7 +5,7 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/dev-julioc/golang-avancado-ia/teste-automatizado/mocks/repository"
+	"github.com/dev-julioc/golang-avancado/teste-automatizado/mocks/repository"
 )
 
 func BuscarDados(client repository.HTTPClient, url string) (map[string]any, error) {

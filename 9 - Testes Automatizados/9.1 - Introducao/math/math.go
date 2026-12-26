@@ -1,6 +1,6 @@
 package math
 
-import "github.com/dev-julioc/golang-avancado-ia/teste-automatizado/introducao/erros"
+import "github.com/dev-julioc/golang-avancado/teste-automatizado/introducao/erros"
 
 func Media(numeros []float64) (float64, error) {
 	if len(numeros) == 0 {

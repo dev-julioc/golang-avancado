@@ -1,4 +1,4 @@
-module github.com/dev-julioc/golang-avancado-ia/channels-padroes-concorrencia/erro-group
+module github.com/dev-julioc/golang-avancado/channels-padroes-concorrencia/erro-group
 
 go 1.27.4
 

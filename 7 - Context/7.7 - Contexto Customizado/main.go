@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/dev-julioc/golang-avancado-ia/context/contexto-customizado/custom"
+	"github.com/dev-julioc/golang-avancado/context/contexto-customizado/custom"
 )
 
 func main() {

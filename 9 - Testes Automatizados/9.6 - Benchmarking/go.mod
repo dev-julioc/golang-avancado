@@ -1,3 +1,3 @@
-module github.com/dev-julioc/golang-avancado-ia/teste-automatizado/banchmarking
+module github.com/dev-julioc/golang-avancado/teste-automatizado/banchmarking
 
 go 1.27.4

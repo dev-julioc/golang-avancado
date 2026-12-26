@@ -1,3 +1,3 @@
-module github.com/dev-julioc/golang-avancado-ia/profiling/block
+module github.com/dev-julioc/golang-avancado/profiling/block
 
 go 1.27.4

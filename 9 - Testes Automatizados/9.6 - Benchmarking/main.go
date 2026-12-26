@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/dev-julioc/golang-avancado-ia/teste-automatizado/banchmarking/math"
+	"github.com/dev-julioc/golang-avancado/teste-automatizado/banchmarking/math"
 )
 
 func main() {

@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/dev-julioc/golang-avancado-ia/teste-automatizado/fuzz-quick/utils"
+	"github.com/dev-julioc/golang-avancado/teste-automatizado/fuzz-quick/utils"
 )
 
 func main() {

@@ -1,9 +1,9 @@
 package main
 
 import (
-	"github.com/dev-julioc/golang-avancado-ia/interfaces-tipos-dinamicos/introducao/pkg/conversor"
-	"github.com/dev-julioc/golang-avancado-ia/interfaces-tipos-dinamicos/introducao/pkg/conversor/json"
-	"github.com/dev-julioc/golang-avancado-ia/interfaces-tipos-dinamicos/introducao/pkg/conversor/xml"
+	"github.com/dev-julioc/golang-avancado/interfaces-tipos-dinamicos/introducao/pkg/conversor"
+	"github.com/dev-julioc/golang-avancado/interfaces-tipos-dinamicos/introducao/pkg/conversor/json"
+	"github.com/dev-julioc/golang-avancado/interfaces-tipos-dinamicos/introducao/pkg/conversor/xml"
 )
 
 func main() {

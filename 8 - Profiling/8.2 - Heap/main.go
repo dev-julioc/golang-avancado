@@ -7,7 +7,7 @@ import (
 	"runtime/pprof"
 	"time"
 
-	"github.com/dev-julioc/golang-avancado-ia/profiling/heap/cache"
+	"github.com/dev-julioc/golang-avancado/profiling/heap/cache"
 )
 
 func simularVazamento(c *cache.Cache) {

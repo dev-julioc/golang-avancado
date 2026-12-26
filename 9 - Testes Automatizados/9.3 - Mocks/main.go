@@ -6,7 +6,7 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/dev-julioc/golang-avancado-ia/teste-automatizado/mocks/usecase"
+	"github.com/dev-julioc/golang-avancado/teste-automatizado/mocks/usecase"
 )
 
 func main() {

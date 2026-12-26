@@ -3,7 +3,7 @@ package math
 import (
 	"testing"
 
-	"github.com/dev-julioc/golang-avancado-ia/teste-automatizado/introducao/erros"
+	"github.com/dev-julioc/golang-avancado/teste-automatizado/introducao/erros"
 	"github.com/stretchr/testify/assert"
 )
 

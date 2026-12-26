@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/dev-julioc/golang-avancado-ia/teste-automatizado/contextos/erros"
+	"github.com/dev-julioc/golang-avancado/teste-automatizado/contextos/erros"
 )
 
 type ctxKey string
