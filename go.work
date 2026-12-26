@@ -57,4 +57,5 @@ use (
 	"./8 - Profiling/8.9 - Perfis via HTTP"
 	"./9 - Testes Automatizados/9.1 - Introducao"
 	"./9 - Testes Automatizados/9.2 - Testfy"
+	"./9 - Testes Automatizados/9.3 - Mocks"
 )
