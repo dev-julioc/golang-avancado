@@ -1,6 +1,7 @@
 package math
 
 import (
+	"slices"
 	"testing"
 
 	"github.com/dev-julioc/golang-avancado/teste-automatizado/introducao/erros"
@@ -92,7 +93,7 @@ func TestFibonacci(t *testing.T) {
 	}{
 		{
 			numero:         5,
-			outputEsperado: []int{1, 2, 3, 4, 5},
+			outputEsperado: []int{1, 1, 2, 3, 5},
 			erroEsperado:   nil,
 		},
 		{
@@ -119,7 +120,7 @@ func TestFibonacci(t *testing.T) {
 			t.Errorf("Erro esperado: %v; obtido %v", teste.erroEsperado, err)
 		}
 
-		if resultado != nil {
+		if !slices.Equal(resultado, teste.outputEsperado) {
 			t.Errorf("Fibonacci(%d) = %d; esperado %d", teste.numero, resultado, teste.outputEsperado)
 		}
 	}

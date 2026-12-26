@@ -1,5 +1,6 @@
-docker run --rm -v "$PWS":src -w /src vektra/mockery:v2.53.3 \
---name=HTTPClient \
---dir=reposity \
---output=repository/mocks \
---outpkg=mocks
+#!/bin/sh
+docker run --rm -v "$PWD":/src -w /src vektra/mockery:v2.53.3 \
+  --name=HTTPClient \
+  --dir=repository \
+  --output=repository/mocks \
+  --outpkg=mocks

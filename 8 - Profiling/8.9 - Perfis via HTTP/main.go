@@ -33,7 +33,7 @@ func main() {
 		result := trabalhoPesado()
 		duracao := time.Since(start)
 
-		fmt.Fprintln(w, "Trabalho pesado concluido\n")
+		fmt.Fprintln(w, "Trabalho pesado concluido")
 		fmt.Fprintf(w, "Resultado: %d\n", result)
 		fmt.Fprintf(w, "Demorou: %s\n", duracao)
 	})

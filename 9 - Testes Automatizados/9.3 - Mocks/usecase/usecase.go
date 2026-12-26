@@ -22,7 +22,7 @@ func BuscarDados(client repository.HTTPClient, url string) (map[string]any, erro
 	var response map[string]any
 
 	if err := json.NewDecoder(resp.Body).Decode(&response); err != nil {
-		return nil, errors.New("json inválido")
+		return nil, errors.New("json invalido")
 	}
 
 	return response, nil

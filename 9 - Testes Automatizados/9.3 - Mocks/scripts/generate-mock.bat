@@ -1,6 +1,6 @@
 @echo off
-docker run --rm -v %cd%:/src -w /src vektra/mockery:v2.53.3 ^
+docker run --rm -v "%cd%:/src" -w /src vektra/mockery:v2.53.3 ^
   --name=HTTPClient ^
-  --dir=resposity ^
+  --dir=repository ^
   --output=repository/mocks ^
-  --outpkg=mocks ^
+  --outpkg=mocks
